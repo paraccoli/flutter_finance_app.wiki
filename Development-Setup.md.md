@@ -680,9 +680,6 @@ graph TD
 **📄 ドキュメントバージョン**: v1.0  
 **👥 作成者**: [@paraccoli](https://github.com/paraccoli)
 
-> **MoneyG Finance App**の開発環境構築ガイドを詳細に解説しました。  
-> 困ったときは、このガイドを参考に環境を再構築してください。 🚀
-
 ---
 
 *📌 **注意**: 環境構築で問題が発生した場合は、[GitHub Issues](https://github.com/paraccoli/flutter_finance_app/issues)でサポートを求めてください。*
