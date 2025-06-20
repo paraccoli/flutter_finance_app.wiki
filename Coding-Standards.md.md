@@ -1,6 +1,5 @@
 # 📋 MoneyG Finance App - コーディング規約
 
-> **高品質で保守可能なコードを目指して**  
 > MoneyG Finance Appの開発における統一的なコーディング標準
 
 ---
