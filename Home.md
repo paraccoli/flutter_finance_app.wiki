@@ -45,7 +45,6 @@ MoneyG Finance Appは、**プライバシーを最優先**に設計された個�
 | **[API リファレンス](API-Reference.md)** | 内部API、メソッド仕様 | 開発者 |
 | **[開発環境セットアップ](Development-Setup.md)** | 環境構築、ツール設定 | 新規開発者 |
 | **[コーディング規約](Coding-Standards.md)** | スタイルガイド、ベストプラクティス | 全開発者 |
-| **[テストガイド](Testing-Guide.md)** | テスト戦略、実装方法 | 開発者 |
 
 ### 📖 ユーザー向け
 
