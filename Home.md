@@ -151,7 +151,7 @@ MoneyG Finance Appは、オープンソースプロジェクトとしてコミ�
 
 ---
 
-**📝 最終更新**: 2025年6月20日  
+**📝 最終更新**: 2025年6月22日  
 **📄 Wiki バージョン**: v1.0  
 **👥 メンテナー**: [@paraccoli](https://github.com/paraccoli)
 
