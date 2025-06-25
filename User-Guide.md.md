@@ -425,16 +425,6 @@ MoneyG Finance Appには、9つの美しいプリセットテーマが用意さ�
 - **[プライバシーポリシー](https://github.com/paraccoli/flutter_finance_app/blob/main/PRIVACY.md)**: データ保護方針
 - **[セキュリティポリシー](https://github.com/paraccoli/flutter_finance_app/blob/main/SECURITY.md)**: セキュリティ情報
 
-### 📈 ロードマップ
-
-今後追加予定の機能：
-
-- 🍎 **iOS版リリース** (v1.3.1)
-- 🌐 **Web版対応** (v1.4.0)
-- 🤝 **テーマ共有機能** (v1.4.0)
-- 🌍 **多言語対応拡張** (v1.5.0)
-- 📊 **AIによる分析強化** (v2.0.0)
-
 ---
 
 **📝 最終更新**: 2025年6月22日  
