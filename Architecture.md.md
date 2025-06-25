@@ -512,7 +512,7 @@ class PluginManager {
 
 ### 🔗 外部リソース
 
-- **[Flutter Architecture Guide](https://flutter.dev/docs/development/architecture)**
+- **[Flutter Architecture Guide](https://docs.flutter.dev/)**
 - **[Dart Language Tour](https://dart.dev/guides/language/language-tour)**
 - **[SQLite Documentation](https://www.sqlite.org/docs.html)**
 - **[Material Design 3](https://m3.material.io/)**
